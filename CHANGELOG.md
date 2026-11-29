@@ -3,6 +3,36 @@
 All notable changes to this project will be documented in this file.
 
 
+## [0.1.1-alpha.5] - 2026-11-29
+
+- chore(renovate): run on fridays and tidy config
+- deps: Lock file maintenance (#71)
+- deps: Update patch/minor dependencies (#70)
+- deps: Lock file maintenance (#69)
+- deps: Update patch/minor dependencies (#68)
+- deps: Lock file maintenance (#67)
+- deps: Update patch/minor dependencies (#66)
+- deps: Lock file maintenance (#65)
+- deps: Update Rust crate toml to 1.2.0 (#64)
+- deps: Lock file maintenance (#63)
+- deps: Update patch/minor dependencies (#62)
+- deps: Lock file maintenance (#61)
+- deps: Update patch/minor dependencies (#60)
+- deps: Lock file maintenance (#59)
+- deps: Update patch/minor dependencies (#58)
+- deps: Lock file maintenance (#57)
+- deps: Update Rust crate minijinja to v3 (#56)
+- deps: Update patch/minor dependencies (#55)
+- deps: Lock file maintenance (#54)
+- deps: Lock file maintenance (#53)
+- deps: Update Rust crate thiserror to 2.0.21 (#52)
+- chore: delete CLAUDE.md symlink
+- deps: Lock file maintenance (#51)
+- deps: Update Rust crate clap to 4.6.7 (#50)
+- deps: Lock file maintenance (#49)
+- deps: Update patch/minor dependencies (#48)
+
+
 ## [0.1.1-alpha.4] - 2026-09-11
 
 - fix: ignore diagnostics when parsing dnf updates
